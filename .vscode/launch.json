@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C++ 디버그 (input.txt 입력)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}/${fileBasenameNoExtension}",
+      "args": ["<", "${fileDirname}/input.txt"],
+      "cwd": "${fileDirname}",
+      "MIMode": "lldb",
+      "preLaunchTask": "build (debug)"
+    }
+  ]
+}

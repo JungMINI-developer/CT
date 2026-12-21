@@ -1,0 +1,13 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.fileDirectoryAsCwd": true,
+  "code-runner.executorMap": {
+    "cpp": "clang++ -std=c++17 -O2 -Wall -Wextra $fileName -o $fileNameWithoutExt && if [ -f input.txt ]; then ./$fileNameWithoutExt < input.txt; else ./$fileNameWithoutExt; fi"
+  },
+  "files.associations": { "*.cpp": "cpp" },
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+  "files.exclude": { "**/.DS_Store": true }
+}

@@ -1,0 +1,4 @@
+.DS_Store
+.vscode/*.log
+*.dSYM/
+백준/**/main
